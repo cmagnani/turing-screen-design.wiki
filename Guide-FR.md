@@ -14,7 +14,9 @@ Tu peux aussi passer un fichier `.turing-project`, un fichier `theme.yaml` ou un
 
 ## Créer une première composition
 
-La barre supérieure s’organise en ruban repliable (**Fichier**, **Accueil**, **Affichage**, **Organiser**, **Essentiels**, **CPU et GPU**, **Mémoire et disque**, **Réseau** et **Date et heure**). Le chevron en haut à droite permet de le réduire ou de le développer. La barre d’accès rapide voisine garde toujours accessibles **Annuler**, **Scénario d’aperçu** (en mode aperçu), **Aperçu** et **À propos**.
+La barre supérieure s’organise en ruban repliable (**Fichier**, **Accueil**, **Affichage**, **Organiser**, **Essentiels**, **CPU et GPU**, **Mémoire et disque**, **Réseau** et **Date et heure**). Le chevron en haut à droite permet de le réduire ou de le développer. La barre d’accès rapide voisine garde toujours accessibles **Enregistrer**, **Annuler**, **Scénario d’aperçu** (en mode aperçu), **Aperçu** et **À propos**. La barre de titre affiche le nom du projet accompagné de l’indicateur **(Modifié)** dès qu’il y a des modifications non sauvegardées.
+
+![Espace de travail Turing Screen Design avec le ruban Essentiels, le canevas et les Calques](images/guide-workspace.png)
 
 1. Ouvre **Affichage → Écran** pour choisir la [taille et l’orientation de l’écran](Screens-FR). La barre de titre affiche la résolution active en pixels.
 2. Dépose un PNG ou un JPEG sur le canevas, ou clique sur **Fond** dans **Accueil** ou **Essentiels** pour ouvrir une image.
@@ -29,6 +31,8 @@ La barre supérieure s’organise en ruban repliable (**Fichier**, **Accueil**, 
    - **Afficher le fond du bloc** et **Afficher le libellé** : active ou masque ces éléments lorsqu’ils sont pris en charge.
 5. Tu peux aussi déplier **Glisser les styles et couleurs** sous **Réglages du bloc** pour déposer directement un style ou l’une des 5 pastilles de couleur sur un bloc.
 
+![Panneau Réglages du bloc pour une mesure sélectionnée](images/guide-block-settings.png)
+
 ## Positionner, grouper et gérer les calques
 
 - Glisse un élément pour le déplacer. Utilise sa poignée bleue pour le redimensionner, ou renseigne **X**, **Y**, **Largeur** et **Hauteur** dans **Géométrie (px)**. Valide avec **Entrée** ou en quittant le champ ; appuie sur **Échap** pour annuler. Le cadenas lie la largeur et la hauteur pour conserver les proportions.
@@ -36,11 +40,15 @@ La barre supérieure s’organise en ruban repliable (**Fichier**, **Accueil**, 
 - Utilise **Grouper** pour réunir les éléments sélectionnés (et **Dégrouper** pour les séparer). Glisse un membre pour déplacer le groupe et utilise la poignée du cadre pour le redimensionner. Le projet conserve les groupes et l’état de leur cadenas.
 - Dans **Calques**, les groupes s’affichent en branches dépliables avec une flèche. Double-clique sur le nom d’un calque ou d’un groupe pour le renommer en ligne (1 à 80 caractères imprimables ; **Entrée** valide, **Échap** annule). Glisse les lignes pour les réordonner, dépose un élément sur un autre pour créer ou rejoindre un groupe, dépose-le dans un groupe, sur **Déposer hors du groupe** pour l’en extraire, ou vers la zone de suppression pour retirer un calque ou un groupe entier.
 
+![Onglet Organiser avec un groupe sélectionné sur le canevas et dans les Calques](images/guide-arrange-layers.png)
+
 ## Prévisualiser et vérifier le canevas
 
 - Active ou désactive **Pourtours** dans **Affichage** pour montrer ou masquer les contours en pointillés des objets non sélectionnés pendant l’édition.
 - Clique sur **Aperçu** dans la barre d’accès rapide du ruban, **Accueil** ou **Affichage** pour masquer les guides d’édition et l’inspecteur. Change **Scénario d’aperçu** entre **Repos**, **En charge** et **Valeurs maximales**. Clique sur **Revenir à l’édition** pour reprendre la modification.
 - Consulte **Vérification du thème** dans la barre de titre (**Thème prêt**, **Thème vide**, **1 problème** ou nombre de problèmes). Clique sur un élément de la liste pour sélectionner et centrer les blocs concernés sur le canevas.
+
+![Mode Aperçu simulé affichant le scénario En charge sans les guides d’édition](images/guide-preview.png)
 
 ## Raccourcis du canevas
 
@@ -50,6 +58,7 @@ La barre supérieure s’organise en ruban repliable (**Fichier**, **Accueil**, 
 | Déplacer la sélection de 10 px | Maj + flèches |
 | Dupliquer les blocs ou groupes sélectionnés | Ctrl + D |
 | Supprimer la sélection | Suppr |
+| Enregistrer le projet actuel | Ctrl + S |
 | Annuler | Ctrl + Z |
 | Zoomer autour du pointeur | Ctrl + molette |
 | Déplacer la vue agrandie | Maintenir Espace et glisser |

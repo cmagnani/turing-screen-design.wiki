@@ -14,7 +14,9 @@ También puedes pasar un archivo `.turing-project`, un archivo `theme.yaml` o un
 
 ## Crear la primera composición
 
-La barra superior usa una cinta contraíble con pestañas (**Archivo**, **Inicio**, **Vista**, **Organizar**, **Esenciales**, **CPU y GPU**, **Memoria y disco**, **Red** y **Fecha y hora**). El botón con flecha arriba a la derecha la contrae o expande. En la barra de acceso rápido contigua siempre tienes a mano **Deshacer**, **Escenario de vista previa** (durante la vista previa), **Vista previa** y **Acerca de**.
+La barra superior usa una cinta contraíble con pestañas (**Archivo**, **Inicio**, **Vista**, **Organizar**, **Esenciales**, **CPU y GPU**, **Memoria y disco**, **Red** y **Fecha y hora**). El botón con flecha arriba a la derecha la contrae o expande. En la barra de acceso rápido contigua siempre tienes a mano **Guardar**, **Deshacer**, **Escenario de vista previa** (durante la vista previa), **Vista previa** y **Acerca de**. La cabecera muestra el nombre del proyecto junto con el indicador **(Modificado)** cuando hay cambios sin guardar.
+
+![Área de trabajo de Turing Screen Design con la cinta Esenciales, el lienzo y el panel Capas](images/guide-workspace.png)
 
 1. Ve a **Vista → Pantalla** para elegir el [tamaño y la orientación de la pantalla](Screens-ES). La cabecera muestra la resolución activa en píxeles.
 2. Suelta un PNG o un JPEG en el lienzo, o pulsa **Fondo** en **Inicio** o **Esenciales** para abrir una imagen.
@@ -29,6 +31,8 @@ La barra superior usa una cinta contraíble con pestañas (**Archivo**, **Inicio
    - **Mostrar fondo del bloque** y **Mostrar etiqueta de medición**: actívalos o desactívalos cuando estén disponibles.
 5. Si lo prefieres, despliega **Arrastrar estilos y colores** bajo **Ajustes del bloque** para soltar estilos o una de las 5 muestras de color directamente sobre un bloque.
 
+![Panel Ajustes del bloque para una medición seleccionada](images/guide-block-settings.png)
+
 ## Colocar, agrupar y gestionar capas
 
 - Arrastra un elemento para moverlo. Usa el tirador azul para cambiar su tamaño o introduce los valores de **X**, **Y**, **Anchura** y **Altura** en **Geometría (px)**. Pulsa **Intro** o sal del campo para aplicar; pulsa **Esc** para cancelar. El candado vincula la anchura y la altura para conservar las proporciones.
@@ -36,11 +40,15 @@ La barra superior usa una cinta contraíble con pestañas (**Archivo**, **Inicio
 - Elige **Agrupar** para unir la selección (y **Desagrupar** para separarla). Arrastra un miembro para mover el grupo y usa el tirador del marco para redimensionarlo. El proyecto guarda los grupos y el estado de su candado.
 - En **Capas**, los grupos aparecen como ramas contraíbles con una flecha. Haz doble clic en el nombre de una capa o grupo para renombrarlo en línea (1–80 caracteres imprimibles; **Intro** confirma, **Esc** cancela). Arrastra las filas para reordenarlas, suelta un elemento sobre otro para crear o unirte a un grupo, suéltalo dentro de un grupo, sobre **Soltar fuera del grupo** para extraerlo, o en la zona de eliminación para quitar una capa o grupo entero.
 
+![Pestaña Organizar con un grupo seleccionado en el lienzo y en Capas](images/guide-arrange-layers.png)
+
 ## Vista previa e inspección del lienzo
 
 - Activa o desactiva **Contornos** en **Vista** para mostrar u ocultar los contornos discontinuos de los objetos no seleccionados al editar.
 - Pulsa **Vista previa** en la barra de acceso rápido, **Inicio** o **Vista** para ocultar las guías de edición y el inspector. Cambia **Escenario de vista previa** entre **En reposo**, **Bajo carga** y **Valores máximos**. Pulsa **Volver a la edición** para regresar.
 - Revisa **Comprobación del tema** en la cabecera (**Tema listo**, **Tema vacío**, **1 problema** o el número de problemas). Al pulsar una incidencia se seleccionan y centran los elementos afectados en el lienzo.
+
+![Modo Vista previa simulada mostrando el escenario Bajo carga sin guías de edición](images/guide-preview.png)
 
 ## Atajos del lienzo
 
@@ -50,6 +58,7 @@ La barra superior usa una cinta contraíble con pestañas (**Archivo**, **Inicio
 | Mover la selección 10 px | Mayús + teclas de flecha |
 | Duplicar los bloques o grupos seleccionados | Ctrl + D |
 | Eliminar la selección | Supr |
+| Guardar el proyecto actual | Ctrl + S |
 | Deshacer | Ctrl + Z |
 | Hacer zoom alrededor del puntero | Ctrl + rueda del ratón |
 | Desplazar la vista ampliada | Mantener Espacio y arrastrar |

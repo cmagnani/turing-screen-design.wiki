@@ -14,7 +14,9 @@ You can also pass a `.turing-project` file, a `theme.yaml` file, or a theme fold
 
 ## Build a first layout
 
-The toolbar uses a collapsible tabbed ribbon (**File**, **Home**, **View**, **Arrange**, **Essentials**, **CPU and GPU**, **Memory and disk**, **Network**, and **Date and time**). Use the chevron button on the top right to collapse or expand it. The quick-access bar next to it keeps **Undo**, **Preview scenario** (during preview), **Preview**, and **About** always reachable.
+The toolbar uses a collapsible tabbed ribbon (**File**, **Home**, **View**, **Arrange**, **Essentials**, **CPU and GPU**, **Memory and disk**, **Network**, and **Date and time**). Use the chevron button on the top right to collapse or expand it. The quick-access bar next to it keeps **Save**, **Undo**, **Preview scenario** (during preview), **Preview**, and **About** always reachable. The header displays the project name along with a **(Modified)** indicator whenever there are unsaved changes.
+
+![Turing Screen Design workspace with the Essentials ribbon, canvas, and Layers panel](images/guide-workspace.png)
 
 1. Go to **View → Screen** to choose a [screen size and orientation](Screens-EN). The header shows the active resolution in pixels.
 2. Drop a PNG or JPEG onto the canvas, or click **Background** in **Home** or **Essentials** to open an image.
@@ -29,6 +31,8 @@ The toolbar uses a collapsible tabbed ribbon (**File**, **Home**, **View**, **Ar
    - **Show block background** and **Show metric label**: toggle visibility where supported.
 5. Alternatively, expand **Drag styles and colors** under **Block settings** to drag style tiles or one of 5 preset color swatches directly onto a block.
 
+![Block settings panel for a selected metric block](images/guide-block-settings.png)
+
 ## Position, group, and manage layers
 
 - Drag an element to move it. Use its blue corner handle to resize it, or enter **X**, **Y**, **Width**, and **Height** under **Geometry (px)**. Press **Enter** or leave the field to apply a value; press **Escape** to cancel. The padlock links width and height to preserve proportions.
@@ -36,11 +40,15 @@ The toolbar uses a collapsible tabbed ribbon (**File**, **Home**, **View**, **Ar
 - Choose **Group** to combine selected elements (and **Ungroup** to separate them). Drag a member to move the group, and use the group’s corner handle to resize the layout together. Groups and their proportions lock are saved in the project.
 - In **Layers**, groups appear as collapsible branches with an expand/collapse arrow. Double-click any layer or group name to rename it inline (1–80 printable characters; **Enter** confirms, **Escape** cancels). Drag rows to reorder them, drop an item onto another item to create or join a group, drop into a group, drop onto **Drop outside the group** to extract an item, or drag a layer or group into the delete area to remove it.
 
+![Arrange tab with a selected group highlighted on the canvas and in Layers](images/guide-arrange-layers.png)
+
 ## Preview and inspect the canvas
 
 - Toggle **Outlines** in **View** to show or hide dashed outlines around unselected objects while editing.
 - Click **Preview** in the ribbon quick-access bar, **Home**, or **View** to hide editing overlays and the inspector. Switch **Preview scenario** between **Idle**, **Under load**, and **Maximum values**. Click **Back to editing** to return.
 - Watch **Theme checks** in the header bar for live export readiness (**Theme ready**, **Empty theme**, **1 issue**, or issue count). Click an issue in the popover to select and focus the affected element(s) on the canvas.
+
+![Simulated Preview mode showing the Under load scenario without editing overlays](images/guide-preview.png)
 
 ## Canvas shortcuts
 
@@ -50,6 +58,7 @@ The toolbar uses a collapsible tabbed ribbon (**File**, **Home**, **View**, **Ar
 | Move the selection by 10 px | Shift + arrow keys |
 | Duplicate selected blocks or groups | Ctrl + D |
 | Delete the selection | Delete |
+| Save the current project | Ctrl + S |
 | Undo | Ctrl + Z |
 | Zoom around the pointer | Ctrl + mouse wheel |
 | Pan the zoomed view | Hold Space and drag |

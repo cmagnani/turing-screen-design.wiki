@@ -4,18 +4,22 @@
 
 ## Guardar, renombrar y volver a abrir un proyecto
 
-Los cambios se guardan automáticamente en un archivo editable `.turing-project`. Este contiene el perfil de pantalla, las capas, los nombres personalizados de capas y grupos, los estilos, las fuentes, los tamaños fijos, los anclajes de 9 posiciones, los grupos y el fondo incrustado. Usa **Carpeta de proyectos** en **Archivo** para encontrarlo. La ubicación predeterminada es `~/.local/share/turing-screen-design/projects`. Si se ha configurado un directorio de datos alternativo, se usa `$XDG_DATA_HOME/turing-screen-design/projects`.
+Los proyectos se guardan manualmente en un archivo editable `.turing-project` al pulsar **Guardar** (en **Archivo**, **Inicio** o la barra de acceso rápido de la cinta) o **Ctrl + S**. El archivo contiene el perfil de pantalla, las capas, los nombres personalizados de capas y grupos, los estilos, las fuentes, los tamaños fijos, los anclajes de 9 posiciones, los grupos y el fondo incrustado. Usa **Carpeta de proyectos** en **Archivo** para encontrarlo. La ubicación predeterminada es `~/.local/share/turing-screen-design/projects`. Si se ha configurado un directorio de datos alternativo, se usa `$XDG_DATA_HOME/turing-screen-design/projects`.
+
+La cabecera y el título de la ventana muestran el nombre del proyecto junto con **(Modificado)** cuando hay cambios sin guardar. Cerrar la ventana, crear un **Nuevo proyecto**, pulsar **Abrir** o soltar un `.turing-project` o un tema en el lienzo con cambios pendientes muestra el aviso **Cambios sin guardar** con las opciones **Guardar**, **Cerrar sin guardar** / **Continuar sin guardar** o **Cancelar**.
 
 Usa **Renombrar** en **Archivo** o **Inicio** para cambiar el nombre del archivo de proyecto actual (1–100 caracteres; sin separadores de ruta, caracteres de control ni punto inicial; nunca sobrescribe un proyecto existente).
 
-Suelta el archivo en el lienzo, selecciónalo con **Abrir** o pásalo por línea de comandos (o ábrelo desde el gestor de archivos) para continuar. Si el proyecto abierto se ha modificado en otro lugar o ya no se puede escribir, el editor guarda los cambios en una copia dentro de la carpeta de proyectos. **Ctrl + Z** deshace hasta 50 cambios de la sesión actual.
+Suelta el archivo en el lienzo, selecciónalo con **Abrir** o pásalo por línea de comandos (o ábrelo desde el gestor de archivos) para continuar. Si el proyecto abierto se ha modificado en otro lugar o ya no se puede escribir al guardar, el editor guarda los cambios en una copia dentro de la carpeta de proyectos. **Ctrl + Z** deshace hasta 50 cambios de la sesión actual.
 
 ## Importar o reabrir un tema existente
 
 Selecciona `theme.yaml` o `theme.turing-project` con **Abrir**, suelta el archivo o su carpeta en el lienzo o pásalo como argumento. Conserva las imágenes referenciadas dentro de la carpeta del tema con sus rutas relativas.
 
-- **Exportaciones de Turing Screen Design sin modificar**: cuando las sumas SHA-256 guardadas en `theme.yaml` coinciden con `background.png` y `theme.turing-project`, el editor restaura el proyecto editable exacto (fondo original, grupos, nombres personalizados y ajustes) como una copia independiente sin alterar la carpeta exportada.
-- **Temas externos o modificados**: la importación crea un proyecto nuevo a partir de `theme.yaml`. Las imágenes estáticas se combinan en el fondo y los bloques de texto y medición compatibles (incluidas fuentes, tamaños fijos, anclajes de 9 posiciones, **VRAM usada** y opciones circulares/de historial) se pueden seguir editando. El resumen indica los elementos omitidos, como sensores no compatibles o imágenes que no se han encontrado.
+- **Exportaciones de Turing Screen Design sin modificar**: cuando las sumas SHA-256 guardadas en `theme.yaml` coinciden con `background.png` y `theme.turing-project`, el editor restaura el proyecto editable exacto (fondo original, grupos, nombres personalizados y ajustes) como una copia independiente sin alterar la carpeta exportada. Si la exportación no incluía nombre interno, se recupera el de la carpeta contenedora.
+- **Temas externos o modificados**: la importación crea un proyecto nuevo a partir de `theme.yaml`, deduciendo el nombre del proyecto a partir de la carpeta contenedora (o del nombre del archivo `.yaml`). Las imágenes estáticas se combinan en el fondo y los bloques de texto y medición compatibles (incluidas fuentes, tamaños fijos, anclajes de 9 posiciones, **VRAM usada** y opciones circulares/de historial) se pueden seguir editando. El resumen indica los elementos omitidos, como sensores no compatibles o imágenes que no se han encontrado.
+
+Los temas importados y las exportaciones reabiertas empiezan sin marcar como modificados y solo se guardan en la carpeta de proyectos cuando pulsas **Guardar** (**Ctrl + S**).
 
 ## Exportar, instalar y previsualizar
 

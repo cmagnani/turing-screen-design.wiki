@@ -4,18 +4,22 @@
 
 ## Enregistrer, renommer et rouvrir un projet
 
-Les modifications sont sauvegardées automatiquement dans un fichier modifiable `.turing-project`. Il contient le profil d’écran, les calques, les noms personnalisés des calques et groupes, les styles, les polices, les tailles de police fixes, les ancrages sur 9 positions, les groupes et le fond intégré. Le bouton **Dossier des projets** sous **Fichier** ouvre son emplacement dans le gestionnaire de fichiers. Par défaut, il s’agit de `~/.local/share/turing-screen-design/projects`, ou de `$XDG_DATA_HOME/turing-screen-design/projects` si un dossier de données personnalisé est configuré.
+Les projets sont enregistrés manuellement dans un fichier modifiable `.turing-project` lorsque tu cliques sur **Enregistrer** (dans **Fichier**, **Accueil** ou la barre d’accès rapide du ruban) ou appuies sur **Ctrl + S**. Le fichier contient le profil d’écran, les calques, les noms personnalisés des calques et groupes, les styles, les polices, les tailles de police fixes, les ancrages sur 9 positions, les groupes et le fond intégré. Le bouton **Dossier des projets** sous **Fichier** ouvre son emplacement dans le gestionnaire de fichiers. Par défaut, il s’agit de `~/.local/share/turing-screen-design/projects`, ou de `$XDG_DATA_HOME/turing-screen-design/projects` si un dossier de données personnalisé est configuré.
+
+La barre de titre affiche le nom du projet accompagné de l’indicateur **(Modifié)** dès qu’il existe des changements non sauvegardés. Fermer la fenêtre, créer un **Nouveau projet**, cliquer sur **Ouvrir** ou déposer un fichier `.turing-project` ou un thème sur le canevas avec des modifications en cours ouvre la fenêtre **Modifications non sauvegardées** proposant **Enregistrer**, **Fermer sans sauvegarder** / **Continuer sans sauvegarder** ou **Annuler**.
 
 Utilise **Renommer** dans **Fichier** ou **Accueil** pour renommer le fichier projet actuel (1 à 100 caractères ; sans séparateur de chemin, caractère de contrôle ni point initial ; aucun projet existant n’est écrasé).
 
-Dépose le fichier projet sur le canevas, sélectionne-le avec **Ouvrir** ou passe-le en argument (ou ouvre-le depuis le gestionnaire de fichiers) pour reprendre la composition. Si le projet ouvert a changé ailleurs ou devient inaccessible en écriture, l’éditeur enregistre tes modifications dans une copie. **Ctrl + Z** permet d’annuler jusqu’à 50 modifications de la session en cours.
+Dépose le fichier projet sur le canevas, sélectionne-le avec **Ouvrir** ou passe-le en argument (ou ouvre-le depuis le gestionnaire de fichiers) pour reprendre la composition. Si le projet ouvert a changé ailleurs ou devient inaccessible en écriture lors de la sauvegarde, l’éditeur enregistre tes modifications dans une copie. **Ctrl + Z** permet d’annuler jusqu’à 50 modifications de la session en cours.
 
 ## Importer ou rouvrir un thème existant
 
 Utilise **Ouvrir** pour sélectionner son `theme.yaml` ou son `theme.turing-project`, dépose le fichier ou son dossier sur le canevas, ou passe-le en ligne de commande. Conserve les images référencées dans le dossier du thème, en respectant leurs chemins relatifs.
 
-- **Export Turing Screen Design non modifié** : lorsque les empreintes SHA-256 inscrites dans `theme.yaml` correspondent à `background.png` et `theme.turing-project`, l’éditeur restaure le projet éditable exact (fond d’origine, groupes, noms personnalisés et réglages) dans une copie détachée sans modifier le dossier exporté.
-- **Thème externe ou modifié** : l’éditeur crée un nouveau projet à partir de `theme.yaml`. Les images statiques sont réunies dans le fond, et les libellés et blocs de mesure pris en charge (dont les polices, tailles fixes, ancrages sur 9 positions, **VRAM utilisée** et options radiales/courbes) restent modifiables. Le bilan d’import signale les éléments ignorés, par exemple les capteurs non pris en charge ou les images manquantes.
+- **Export Turing Screen Design non modifié** : lorsque les empreintes SHA-256 inscrites dans `theme.yaml` correspondent à `background.png` et `theme.turing-project`, l’éditeur restaure le projet éditable exact (fond d’origine, groupes, noms personnalisés et réglages) dans une copie détachée sans modifier le dossier exporté. Si l’export ne contient pas de nom interne, il reprend le nom du dossier parent.
+- **Thème externe ou modifié** : l’éditeur crée un nouveau projet à partir de `theme.yaml` en déduisant son nom du dossier parent (ou du nom du fichier `.yaml` personnalisé). Les images statiques sont réunies dans le fond, et les libellés et blocs de mesure pris en charge (dont les polices, tailles fixes, ancrages sur 9 positions, **VRAM utilisée** et options radiales/courbes) restent modifiables. Le bilan d’import signale les éléments ignorés, par exemple les capteurs non pris en charge ou les images manquantes.
+
+Les thèmes importés et exports rouverts démarrent sans indicateur de modification et ne sont écrits dans le dossier des projets que lorsque tu cliques sur **Enregistrer** (**Ctrl + S**).
 
 ## Exporter, installer et prévisualiser
 
